@@ -1,5 +1,7 @@
 name: habitsbangla
-description: A new Flutter project.
+description: Habit tracking app built with Flutter, designed for Bangla-language users with local SQLite storage and dynamic themes.
+homepage: https://github.com/nurunnobejisan/bangla-habit-tracker
+repository: https://github.com/nurunnobejisan/bangla-habit-tracker
 
 # The following line prevents the package from being accidentally published to
 # pub.dev using `flutter pub publish`. This is preferred for private packages.
