@@ -1,0 +1,54 @@
+name: Bug report
+description: Report a problem in Bangla Habit Tracker
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the report. Habit data lives in SQLite on the device — please don't
+        paste personal notes from your database.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Habit list / create / edit
+        - Day log & streaks
+        - Database (sqflite)
+        - Theme (light/dark)
+        - Build / run / dependencies
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. flutter pub get && flutter run
+        2. Create a habit with ...
+        3. ...
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: Environment
+      placeholder: Flutter 3.x / Android 14 / iOS 17
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      render: shell
